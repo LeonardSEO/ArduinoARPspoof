@@ -106,7 +106,7 @@ Gratuitous ARP broadcaster for lab validation using an Arduino Nano paired with 
 ---
 
 ## License
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+LeonardSEO’s original contributions are licensed under [MITNC-1.0](LICENSE). Upstream material remains under [MIT](LICENSE).
 
 ---
 
